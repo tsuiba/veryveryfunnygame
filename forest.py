@@ -1,15 +1,17 @@
 
-print("You enter the forest")
-print("A very big and angry troll appears front of you!")
+def enter_forest():
 
-choice = input("Do you want to fight? (yes/no): ")
-onko_miekka = input('Do you have a sword? (yes/no): ')
+    print("You enter the forest")
+    print("A very big and angry troll appears front of you!")
 
-if (choice == "yes" and onko_miekka == "no"):
-    print("You fight the troll and your ass is kicked!")
+    choice = input("Do you want to fight? (yes/no): ")
+    onko_miekka = input('Do you have a sword? (yes/no): ')
 
-elif (choice =="yes" and onko_miekka == "yes"):
-    print("You plunge the sword up in the troll's ass, making shishtrollkebab!")
+    if (choice == "yes" and onko_miekka == "no"):
+        print("You fight the troll and your ass is kicked!")
 
-else:
-    print("You escape back to village.")
+    elif (choice =="yes" and onko_miekka == "yes"):
+        print("You plunge the sword up in the troll's ass, making shishtrollkebab!")
+
+    else:
+        print("You escape back to village.")
