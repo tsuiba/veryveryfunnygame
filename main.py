@@ -3,13 +3,26 @@ from forest import enter_forest
 from shop import open_shop
 
 print("Welcome to play very very funny game")
-print("this is new branch")
-choice = input("Choose: ")
+print("You enter a village.")
 
-if(choice == "1"):
-    enter_forest()
-elif(choice == "2"):
-    open_shop()
+def enter_village():
+    # if soihtu
+    # enter_cave()
+
+    choice = input("Where do you want to go? (1:forest/2:shop)")
+
+    if(choice == "1"):
+        enter_forest()
+    elif(choice == "2"):
+        open_shop()
+
+def enter_cave():
+    print("You entered a cave, but there was a huge giraffe so you run right back to the village.")
+
+while True:
+    enter_village()
+
+
 
     # Tee main.py:sta kylä, johon pääsee palaamaan kaupasta ja metsästä ja kylässä on mahdollisuus
     # tehdä uudestaan valinta seuraavasta toiminnosta
