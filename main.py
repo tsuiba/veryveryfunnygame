@@ -5,6 +5,8 @@ from shop import open_shop
 print("Welcome to play very very funny game")
 print("You enter a village.")
 
+shop_choice = None
+
 def enter_village():
     # if soihtu
     # enter_cave()
@@ -14,10 +16,13 @@ def enter_village():
     if(choice == "1"):
         enter_forest()
     elif(choice == "2"):
-        open_shop()
+        shop_choice = open_shop()
 
 def enter_cave():
-    print("You entered a cave, but there was a huge giraffe so you run right back to the village.")
+    if shop_choice == 3:
+        print("You can see awesome cave paintings of a huge giraffe with your torch. As you admire them you accidentally set your shirt and pants on fire. You run back to the village.")
+    else:
+        print("You entered a cave, but there was a huge giraffe so you run right back to the village.")
 
 while True:
     enter_village()
