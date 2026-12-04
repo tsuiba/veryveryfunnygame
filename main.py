@@ -16,12 +16,10 @@ def enter_village():
         enter_forest()
     elif(choice == "2"):
         shop_choice = open_shop()
-        print('Tultiin kaupasta, shop choice:', shop_choice)
     elif(choice == "3"):
         enter_cave()
 
 def enter_cave():
-    print('Caven shop_choice:', shop_choice)
     if shop_choice == "3":
         print("You can see awesome cave paintings of a huge giraffe with your torch. As you admire them you accidentally set your shirt and pants on fire. You run back to the village.")
     else:
