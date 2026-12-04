@@ -8,18 +8,21 @@ print("You enter a village.")
 shop_choice = None
 
 def enter_village():
-    # if soihtu
-    # enter_cave()
+    global shop_choice
 
-    choice = input("Where do you want to go? (1:forest/2:shop)")
+    choice = input("Where do you want to go? (1:forest/2:shop/3:cave)")
 
     if(choice == "1"):
         enter_forest()
     elif(choice == "2"):
         shop_choice = open_shop()
+        print('Tultiin kaupasta, shop choice:', shop_choice)
+    elif(choice == "3"):
+        enter_cave()
 
 def enter_cave():
-    if shop_choice == 3:
+    print('Caven shop_choice:', shop_choice)
+    if shop_choice == "3":
         print("You can see awesome cave paintings of a huge giraffe with your torch. As you admire them you accidentally set your shirt and pants on fire. You run back to the village.")
     else:
         print("You entered a cave, but there was a huge giraffe so you run right back to the village.")
